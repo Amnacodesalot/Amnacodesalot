@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Amna 
 
-<!--
-**Amnacodesalot/Amnacodesalot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ **Web Developer | Software Engineering Undergraduate**
+ Based in Sri Lanka
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  About Me
+
+I am a passionate web developer with experience in building dynamic and responsive web applications. I enjoy working with both front-end and back-end technologies and continuously improving my skills.
+
+---
+
+##  Tech Stack
+
+* HTML, CSS, JavaScript
+* PHP
+* Java, Python, C#
+* SQL Server
+* Figma
+
+---
+
+##  Projects
+
+ **E-Commerce Website**
+
+* Built using HTML, CSS, JavaScript, PHP
+* Features product listing and management
+* Integrated database functionality
+
+ **Hospital Management System**
+
+* Built using Java
+* Manages patient records and operations
+
+---
+
+##  Contact Me
+
+* Email: [amnawaz28@gmail.com](mailto:amnawaz28@gmail.com)
+* LinkedIn: https://www.linkedin.com/in/amna-wazeer-8785002b0/
